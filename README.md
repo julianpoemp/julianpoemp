@@ -2,10 +2,10 @@
   <tbody>
     <tr>
       <td>
-        <img src="https://github-stats-extended-rose.vercel.app/api?username=julianpoemp&show_icons=true&theme=dark&count_private=true"/>
+        <img src="https://github-stats-extended-rose.vercel.app/api?username=julianpoemp&show_icons=true&theme=dark&count_private=true&t=67237"/>
       </td>
       <td>
-        <img src="https://github-stats-extended-rose.vercel.app/api/top-langs/?username=julianpoemp&layout=compact&show_icons=true&theme=dark&count_private=true" />
+        <img src="https://github-stats-extended-rose.vercel.app/api/top-langs/?username=julianpoemp&layout=compact&show_icons=true&theme=dark&count_private=true&t=67237" />
       </td>
     </tr>
   </tbody>
